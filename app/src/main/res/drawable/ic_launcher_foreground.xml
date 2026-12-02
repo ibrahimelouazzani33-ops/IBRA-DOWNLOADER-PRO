@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Background circle -->
+    <path
+        android:fillColor="#0A0A0F"
+        android:pathData="M54,54m-54,0a54,54 0,1 1,108 0a54,54 0,1 1,-108 0" />
+    <!-- Neon glow outer -->
+    <path
+        android:fillColor="#00FFFF"
+        android:strokeWidth="2"
+        android:strokeColor="#00FFFF"
+        android:pathData="M54,54m-45,0a45,45 0,1 1,90 0a45,45 0,1 1,-90 0" />
+    <!-- Inner glow -->
+    <path
+        android:fillColor="#FF00FF"
+        android:strokeWidth="1.5"
+        android:strokeColor="#FF00FF"
+        android:pathData="M54,54m-35,0a35,35 0,1 1,70 0a35,35 0,1 1,-70 0" />
+    <!-- Download arrow -->
+    <path
+        android:fillColor="#00FFFF"
+        android:pathData="M54,30 L39,45 L46,45 L46,65 L62,65 L62,45 L69,45 Z" />
+    <!-- Neon accent lines -->
+    <path
+        android:strokeColor="#00FFFF"
+        android:strokeWidth="1"
+        android:pathData="M30,30 L40,30 M68,30 L78,30 M30,78 L40,78 M68,78 L78,78" />
+    <path
+        android:strokeColor="#FF00FF"
+        android:strokeWidth="1"
+        android:pathData="M30,30 L30,40 M30,68 L30,78 M78,30 L78,40 M78,68 L78,78" />
+</vector>

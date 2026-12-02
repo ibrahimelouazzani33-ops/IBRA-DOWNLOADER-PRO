@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Neon Theme Colors -->
+    <color name="neon_black">#0A0A0F</color>
+    <color name="neon_dark">#0D0D1A</color>
+    <color name="neon_darker">#050508</color>
+
+    <!-- Neon Accents -->
+    <color name="neon_cyan">#00FFFF</color>
+    <color name="neon_pink">#FF00FF</color>
+    <color name="neon_green">#39FF14</color>
+    <color name="neon_blue">#0080FF</color>
+    <color name="neon_purple">#BC13FE</color>
+    <color name="neon_orange">#FF6600</color>
+    <color name="neon_yellow">#FFFF00</color>
+    <color name="neon_red">#FF073A</color>
+
+    <!-- Neon Glow Variants (with alpha) -->
+    <color name="neon_cyan_glow">#4000FFFF</color>
+    <color name="neon_pink_glow">#40FF00FF</color>
+    <color name="neon_green_glow">#4039FF14</color>
+    <color name="neon_blue_glow">#400080FF</color>
+
+    <!-- Surface Colors -->
+    <color name="surface_dark">#1A1A2E</color>
+    <color name="surface_card">#16162A</color>
+    <color name="surface_elevated">#1E1E3A</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#B0B0C0</color>
+    <color name="text_muted">#606080</color>
+    <color name="text_on_neon">#000000</color>
+
+    <!-- State Colors -->
+    <color name="success_green">#00FF88</color>
+    <color name="warning_orange">#FFB800</color>
+    <color name="error_red">#FF3366</color>
+    <color name="info_blue">#00D4FF</color>
+
+    <!-- Progress Colors -->
+    <color name="progress_bg">#0D0D1A</color>
+    <color name="progress_fill_cyan">#00FFFF</color>
+    <color name="progress_fill_green">#39FF14</color>
+    <color name="progress_fill_orange">#FF6600</color>
+    <color name="progress_fill_red">#FF073A</color>
+
+    <!-- Divider -->
+    <color name="divider_neon">#303050</color>
+
+    <!-- Fireworks Colors -->
+    <color name="firework_1">#FF00FF</color>
+    <color name="firework_2">#00FFFF</color>
+    <color name="firework_3">#FFFF00</color>
+    <color name="firework_4">#FF6600</color>
+    <color name="firework_5">#39FF14</color>
+    <color name="firework_6">#BC13FE</color>
+    <color name="firework_7">#FF073A</color>
+    <color name="firework_8">#00FF88</color>
+</resources>

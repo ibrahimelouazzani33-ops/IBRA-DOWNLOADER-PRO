@@ -1,0 +1,79 @@
+<resources>
+    <string name="app_name">IBRA-DOWNLOADER PRO</string>
+    <string name="app_short_name">IBRA PRO</string>
+
+    <!-- Welcome Screen -->
+    <string name="welcome_title">إبراهيم الوزاني كيسلم عليك</string>
+    <string name="welcome_subtitle">تبرع ليا معا راسك</string>
+    <string name="welcome_button">مرحبا بسلامك اخي ابراهيم وشكرا</string>
+
+    <!-- Main Screen -->
+    <string name="main_title">IBRA-DOWNLOADER PRO</string>
+    <string name="main_subtitle">محرك التحميل الفائق الشامل</string>
+    <string name="paste_button">لصق سريع</string>
+    <string name="add_url_hint">أضف رابط الفيديو أو الصوت هنا…</string>
+    <string name="add_to_queue">إضافة للطابور</string>
+    <string name="download_all">تحميل الكل</string>
+    <string name="clear_queue">مسح الطابور</string>
+    <string name="sound_toggle_on">الصوت: مفعل</string>
+    <string name="sound_toggle_off">الصوت: مكتوم</string>
+
+    <!-- Download Queue -->
+    <string name="queue_title">طابور التحميل</string>
+    <string name="queue_empty">الطابور فارغ، أضف روابط لبدء التحميل</string>
+    <string name="downloading">جاري التحميل…</string>
+    <string name="paused">متوقف مؤقتاً</string>
+    <string name="completed">مكتمل</string>
+    <string name="failed">فشل</string>
+    <string name="pending">في الانتظار</string>
+    <string name="pause">إيقاف</string>
+    <string name="resume">استئناف</string>
+    <string name="cancel">إلغاء</string>
+    <string name="retry">إعادة محاولة</string>
+    <string name="open_file">فتح الملف</string>
+    <string name="share_file">مشاركة</string>
+
+    <!-- Quality Options -->
+    <string name="quality_4k">4K Ultra HD</string>
+    <string name="quality_1080p">1080p Full HD</string>
+    <string name="quality_720p">720p HD</string>
+    <string name="quality_480p">480p SD</string>
+    <string name="quality_audio">MP3 Audio</string>
+    <string name="quality_best">أفضل جودة</string>
+
+    <!-- Notifications -->
+    <string name="notification_channel_downloads">التحميلات</string>
+    <string name="notification_channel_downloads_desc">إشعارات تقدم التحميلات</string>
+    <string name="notification_downloading">جاري التحميل: %s</string>
+    <string name="notification_completed">اكتمل التحميل: %s</string>
+    <string name="notification_failed">فشل التحميل: %s</string>
+    <string name="notification_paused">متوقف: %s</string>
+
+    <!-- Settings -->
+    <string name="settings_title">الإعدادات</string>
+    <string name="setting_download_path">مسار التحميل</string>
+    <string name="setting_max_concurrent">أقصى تحميلات متزامنة</string>
+    <string name="setting_audio_enabled">أصوات تفاعلية</string>
+    <string name="setting_notifications_enabled">إشعارات حية</string>
+    <string name="setting_theme">السمة</string>
+    <string name="setting_language">اللغة</string>
+    <string name="setting_about">حول التطبيق</string>
+    <string name="about_text">IBRA-DOWNLOADER PRO v2.0\nالمطور: إبراهيم الوزاني\nنسخة خاصة مطورة بالكامل</string>
+
+    <!-- Errors -->
+    <string name="error_no_url">يرجى إدخال رابط صالح</string>
+    <string name="error_network">خطأ في الاتصال بالشبكة</string>
+    <string name="error_extraction">فشل استخراج معلومات الفيديو</string>
+    <string name="error_download_failed">فشل التحميل، حاول مرة أخرى</string>
+    <string name="error_permission_storage">يتطلب إذن التخزين لحفظ الملفات</string>
+    <string name="error_permission_notification">يتطلب إذن الإشعارات لعرض التقدم</string>
+
+    <!-- Success -->
+    <string name="success_added_to_queue">تمت الإضافة للطابور</string>
+    <string name="success_download_started">بدأ التحميل</string>
+    <string name="success_download_completed">اكتمل التحميل بنجاح</string>
+    <string name="success_saved_to_gallery">تم الحفظ في المعرض</string>
+
+    <!-- Fireworks -->
+    <string name="fireworks_title">🎆 الألعاب النارية 🎆</string>
+</resources>
